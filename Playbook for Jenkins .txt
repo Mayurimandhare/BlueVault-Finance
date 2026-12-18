@@ -126,3 +126,7 @@ Playbook starts below:
     - name: Show kubectl version
       ansible.builtin.debug:
         msg: "{{ kubectl_version.stdout }}"
+
+
+
+
